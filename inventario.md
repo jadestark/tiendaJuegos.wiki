@@ -1,0 +1,1 @@
+Aqui se llevara cabo el inventario de la tienda de juegos
